@@ -1,1 +1,18 @@
 
+
+plugins {
+    id 'com.android.application'
+}
+
+android {
+    namespace 'com.example.arduinophone'
+    compileSdk 35
+
+    defaultConfig {
+        applicationId 'com.example.arduinophone'
+        minSdk 23
+        targetSdk 28
+        versionCode 1
+        versionName '0.1'
+    }
+}
